@@ -12,4 +12,5 @@ Simple and clean personal portfolio built with HTML and CSS.
 - CSS
 
 ## Live Demo
-https://webdeveloper-a.github.io/html-css-portfolio/
+
+https://webdeveloper-a.github.io/portfolio/
